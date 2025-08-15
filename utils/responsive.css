@@ -1,0 +1,54 @@
+@media (max-width: 1000px) {
+    html {
+        font-size: 55%;
+    }
+
+    .hero-content h1 {
+        font-size: 5.5rem;
+    }
+}
+
+@media (max-width: 750px) {
+    html {
+        font-size: 46%;
+    }
+
+    .hero-content h1 {
+        font-size: 5rem;
+    }
+}
+
+@media (max-width: 561px) {
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .close-btn {
+        display: block;
+    }
+
+    .hero-sec {
+        background-size: cover;
+    }
+
+    nav {
+        display: none;
+    }
+
+    .nav-links {
+        font-size: 2.8rem;
+    }
+
+    .hero-content p {
+        padding: 0 4rem;
+    }
+
+    .hero-content h1 {
+        font-size: 3.5rem;
+    }
+
+    #menu-icon {
+        display: block;
+    }
+}
